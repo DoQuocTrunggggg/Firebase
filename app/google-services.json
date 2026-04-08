@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "936493333602",
+    "project_id": "btcn0804",
+    "storage_bucket": "btcn0804.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:936493333602:android:9039e0c53097d894c3a53b",
+        "android_client_info": {
+          "package_name": "com.example.btcn_08_04"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWKMSXNEZMM1Se7WF7vrUQRq-sUB3Ft48"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
